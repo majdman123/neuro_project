@@ -1,0 +1,13 @@
+# Data files (too large for GitHub, re-downloaded via MNE)
+*.fif
+*.fif.gz
+mne_data/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# macOS
+.DS_Store
